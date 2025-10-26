@@ -2,6 +2,10 @@
 
 A modern ticket management web application built with Vue 3, Vite, and Tailwind CSS.
 
+# Live URL
+
+https://hng-stage-2-vue-version.vercel.app/
+
 ## Features
 
 - 🎨 Modern UI with wavy hero section and decorative elements
